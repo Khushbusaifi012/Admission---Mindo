@@ -1,0 +1,47 @@
+// collegeData.js
+const collegeData = {
+    "college_by_course": {
+      "college_course": [
+        "BBA Colleges",
+        "MBA Colleges",
+        "BBM Colleges",
+        "PGDM Colleges",
+        "Distance Colleges"
+      ]
+    },
+    "college_by_city": {
+      "city_name": [
+        "Delhi",
+        "Maharashtra",
+        "Tamil Nadu",
+        "Rajasthan",
+        "Andhra Pradesh"
+      ]
+    },
+    "popular_colleges": {
+      "popular_college": [
+        "AIIMS, New Delhi",
+        "Kasturba Medical College, Mangalore",
+        "Aligarh Muslim University, UP"
+      ]
+    },
+    "college_by_state": {
+      "state_name": [
+        "Noida",
+        "Mumbai",
+        "Bangalore",
+        "Chennai",
+        "Pune"
+      ]
+    },
+    "college_by_specialisation": {
+      "specialisation": [
+        "MS General Surgery Colleges",
+        "MS Orthopaedics College",
+        "MS Anatomy Colleges",
+        "MD Pathology Colleges",
+        "MD Dermatology Colleges"
+      ]
+    }
+  };
+  

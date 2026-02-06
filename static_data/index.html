@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>College Data</title>
+</head>
+<body>
+  <h1>College Information</h1>
+  <div id="output"></div>
+
+  <!-- Import the JSON data -->
+  <script src="data.json"></script>
+
+  <!-- Main script to display data -->
+  <script>
+    const outputDiv = document.getElementById('output');
+    outputDiv.innerHTML = '<h2>Popular Colleges</h2><ul>' +
+      collegeData.college_by_course.college_course.map(college => `<li>${college}</li>`).join('') +
+      collegeData.col
+      '</ul>';
+  </script>
+</body>
+</html>
